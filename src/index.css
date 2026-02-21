@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    color-scheme: light;
+  }
+
+  body {
+    @apply text-gray-800 antialiased;
+  }
+}
+
+@layer components {
+  /* Fundo floral - fundo-mulheres.jpg na pasta public */
+  .app-bg {
+    background-image: url('/fundo-mulheres.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+  }
+
+  /* Container: vidro fosco (80% opacidade) para legibilidade sobre fundo claro */
+  .form-container {
+    background-color: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    box-shadow: 0 8px 32px rgba(139, 41, 66, 0.12);
+  }
+
+}
