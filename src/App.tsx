@@ -1,4 +1,5 @@
 import React from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import { AuthProvider, useAuth } from './contexts/AuthContext';
 import { Router, useParams } from './components/Router';
 import Auth from './components/Auth';
@@ -53,6 +54,7 @@ function App() {
     <Router>
       <AuthProvider>
         <AppContent />
+        <Analytics />
       </AuthProvider>
     </Router>
   );
